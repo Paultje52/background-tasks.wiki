@@ -1,7 +1,7 @@
 # Loading
 First, load `background-tasks` with Node's `require` function.
 ```js
-let BackgroundQueue = require("background-tasks");
+const BackgroundQueue = require("background-tasks");
 ```
 
 # Constructing
