@@ -27,7 +27,8 @@ And the third, and last, property needs to be `instance`, and this can just be y
 
 ## One more thing!
 With the `execute` functions, you’re sending a function. But all the variables that are declaired outside that function, aren’t available in the function. If you need to use packages, load them with `require`. If you need data, you can get it as a parameter or you need to request it yourself in the function.<br>
-If you’re using a callback in the function, you can return a promise and resolve it when you’re finished to get the data to the main thread!
+If you’re using a callback in the function, you can return a promise and resolve it when you’re finished to get the data to the main thread!<br>
+> **Warning:** You can only give parameters that are accepted by `JSON.stringify`!
 ```js
 // Use request for an api call, then sort the data and return it to the main process.
 let urlVariable = “some-url.com”; // We have the url in the mai process.
